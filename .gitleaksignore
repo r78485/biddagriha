@@ -1,0 +1,6 @@
+# Verified false positives: non-secret LocalStorage key identifier for exam result deletion tombstones
+# Source code declaration in src/db/database.ts:851
+38df5df39c067c4af106edb5fc9c49bb39aea2d4:src/db/database.ts:generic-api-key:851
+# Historical prose references in commit ab812fd (removed from HEAD; preserved here without rewriting Git history)
+ab812fd63889d1d1f76f4241e2384279586abb7f:.gitleaksignore:generic-api-key:2
+ab812fd63889d1d1f76f4241e2384279586abb7f:docs/FINAL_OSS_READINESS_REPORT.md:generic-api-key:144

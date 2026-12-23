@@ -1,0 +1,61 @@
+# Dependencies
+node_modules/
+.pnp
+.pnp.js
+
+# Build and Production Artifacts
+dist/
+release/
+coverage/
+Ready to Repo/
+Biddalok - GitHub Ready/
+*.tsbuildinfo
+
+# Environment Variables & Secrets
+.env
+.env.*
+!.env.example
+deployment/.env
+!deployment/.env.example
+
+# Cryptographic Keys & Certificates (Never Commit)
+*.pem
+*.key
+*.p12
+*.pfx
+*.jks
+*.crt
+
+# Local Databases, Media & Backups (Prevent Student/Institutional Data Leakage)
+Media/
+biddalok_media/
+*.db
+*.db-wal
+*.db-shm
+*.sqlite
+*.sqlite3
+*.enc
+*.bak
+*.bdlk
+*.exe
+*backup*.json
+biddalok_offline_database.json
+
+# Logs
+*.log
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+pnpm-debug.log*
+
+# System & Editor
+.DS_Store
+Thumbs.db
+.idea/
+.vscode/*
+!.vscode/extensions.json
+
+# Temporary & Cache
+scratch/
+scripts/scholarship_preview.*
+scripts/font_preview.*

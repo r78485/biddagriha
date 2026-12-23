@@ -1,0 +1,8 @@
+blank_issues_enabled: false
+contact_links:
+  - name: Security Vulnerability Reporting
+    url: https://github.com/AhammadAnsar/Biddalok/blob/main/SECURITY.md
+    about: Please do NOT report security vulnerabilities or privacy leaks in public issues. Follow SECURITY.md for responsible private disclosure.
+  - name: Support & Documentation
+    url: https://github.com/AhammadAnsar/Biddalok/blob/main/SUPPORT.md
+    about: Check installation guides, troubleshooting steps, and community support options before opening an issue.

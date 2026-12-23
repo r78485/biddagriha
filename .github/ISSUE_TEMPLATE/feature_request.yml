@@ -1,0 +1,50 @@
+name: Feature Request
+description: Propose an improvement or new educational workflow for Biddalok.
+title: "[Feature]: "
+labels: ["enhancement", "triage"]
+body:
+  - type: textarea
+    id: problem
+    attributes:
+      label: Problem statement / educational need
+      description: Describe the administrative or academic problem faced by schools or institutions.
+    validations:
+      required: true
+  - type: textarea
+    id: proposal
+    attributes:
+      label: Proposed solution
+      description: Describe how you envision this feature working, including offline-first and Bengali/English localization considerations.
+    validations:
+      required: true
+  - type: dropdown
+    id: module
+    attributes:
+      label: Affected module
+      options:
+        - Student Management / Admission / Attendance
+        - Examination & Result Processing
+        - Scholarships & Stipends (HSP / Revenue)
+        - Teacher, Staff & Payroll (HR)
+        - Managing Committee & Governance
+        - Co-Curricular Activities (CCAM)
+        - Finance & Accounting
+        - Testimonials & Printing / ID Cards
+        - Backup, Sync & Offline Architecture
+        - Security & Access Control
+        - Documentation / Localization
+        - Other
+    validations:
+      required: true
+  - type: textarea
+    id: regulatory
+    attributes:
+      label: Board / Ministry / DSHE / PMEAT reference (if applicable)
+      description: Link or cite relevant Bangladesh education board, DSHE, or PMEAT rules or form templates.
+  - type: checkboxes
+    id: offline
+    attributes:
+      label: Offline-first alignment
+      options:
+        - label: I have considered how this feature works without an active internet connection.
+          required: false

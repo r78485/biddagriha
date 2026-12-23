@@ -1,0 +1,29 @@
+# Gitleaks configuration for Biddalok (বিদ্যালোক)
+# Extends the full official default ruleset without disabling any detectors.
+
+title = "Biddalok Secret Detection Configuration"
+
+[extend]
+useDefault = true
+
+[[allowlists]]
+description = "PMEAT HSP 30-question form schema field identifiers (verified non-secret TypeScript property keys in hspFormDefinition.ts)"
+condition = "AND"
+paths = [
+  '''^src/pages/scholarships/hsp/hspFormDefinition\.ts$'''
+]
+regexTarget = "line"
+regexes = [
+  '''^\s*key:\s*'q[0-9]{1,2}_[A-Za-z]+',\s*$'''
+]
+
+[[allowlists]]
+description = "Exam result deletion tombstone LocalStorage key identifier (verified non-secret browser storage key in src/db/database.ts)"
+condition = "AND"
+paths = [
+  '''^src/db/database\.ts$'''
+]
+regexTarget = "line"
+regexes = [
+  '''^\s*const\s+EXAM_RESULT_TOMBSTONE_LS_KEY\s*=\s*'biddalok_exam_result_tombstones_v1';\s*$'''
+]
